@@ -32,7 +32,8 @@ private:
 ```cpp
 #include <iostream>
 #include <string>
-#include "cqueue.hpp"
+
+#include "cqueue.h"
 
 using namespace std;
 
