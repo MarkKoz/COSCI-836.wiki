@@ -1,4 +1,3 @@
-# Assignment 1
 ### Introduction
     Abandon all hope, ye who enter here.
 
