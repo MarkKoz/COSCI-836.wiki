@@ -10,7 +10,7 @@ starts with zero and ends with one less than the length of the array.
 
 While an array is a data structure, it is not a very sophisticated one. It only
 contains data. It has no built-in logic or functions. By contrast, the data
-structure you will be creating for [Assignment #2](../Assignment-2), a `Stack`
+structure you will be creating for [Assignment #2](Assignment-2), a `Stack`
 class, will have built-in logic and functions.
 
 ### Stack
@@ -38,13 +38,13 @@ empty, false if the stack is not empty. Similarly, `IsFull` returns true if the
 stack is full, false if the stack is not full.
 
 However, what does empty and full mean in the context of a stack? It depends on
-how you store your data. If, as in [Assignment #2](../Assignment-2), you store
+how you store your data. If, as in [Assignment #2](Assignment-2), you store
 your data in an array, the array is empty when no data is stored in it, and the
 array is full when each of the elements of the array contains data for the stack
 (except for the last element, so `IsFull` would return true).
 
 The following examples concern a 4 element character array. As in
-[Assignment #2](../Assignment-2), the character array in this example is not a
+[Assignment #2](Assignment-2), the character array in this example is not a
 C-string, so there is no need for a `NULL` character at the end. The array just
 consists of characters entered by the user.
 
@@ -88,17 +88,17 @@ they cannot be accessed from outside of the class, such as from `main`. Instead,
 you read from or write to variables using member functions.
 
 Data usually consists of values on which your class operates. In
-[Assignment #2](../Assignment-2), the data on which your `Stack` class operates
+[Assignment #2](Assignment-2), the data on which your `Stack` class operates
 are the characters inputted by the user. The first character inputted is the
 first item of the stack, the second character the second item of the stack, and
 so on.
 
 These inputted characters need to be stored somewhere. In
-[Assignment #2](../Assignment-2), they are stored in a character array. However,
+[Assignment #2](Assignment-2), they are stored in a character array. However,
 this is not the only alternative. In later assignments, you will store data in
 linked lists, trees, etc.
 
-Since in [Assignment #2](../Assignment-2) the characters inputted by the user
+Since in [Assignment #2](Assignment-2) the characters inputted by the user
 are stored in a character array, a character array therefore should be a member
 variable of the `Stack` class. As for the length of the array, the assignment
 provides that the user will not input more than 20 characters, including the
