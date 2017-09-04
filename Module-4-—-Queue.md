@@ -1,5 +1,5 @@
-Module #3 concerned a stack. This lecture will concern a similar, but different
-data structure, a queue.
+[Module #3](Module-3-—-Stack) concerned a stack. This lecture will concern a
+similar, but different data structure, a queue.
 
 ### Queue
 Queues are discussed in Chapter 5, section 5.3. Queues are
@@ -95,7 +95,7 @@ Two solutions are discussed there. The first alternative involves using a count
 variable. The second alternative involves using `front` to indicate the index of
 the array element **before** the `front` element of the queue, rather than the
 index of the `front` element itself. You will use this second alternative in
-Assignment #3.
+[Assignment #3](Assignment-3).
 
 This implementation of a circular queue requires that one slot in the array will
 always be empty, even when the queue is full. Therefore, the size of the array
@@ -189,7 +189,7 @@ data[(front + 1) % MAX]
 As with the `Stack` class, variables in `Queue` classes have two purposes,
 holding data and maintaining "state." The variables that maintain state are
 `front` and `rear`. The variable that holds the data will be an array of the
-type specified in Assignment #3.
+type specified in [Assignment #3](Assignment-3).
 
 The table below summarize the member variables of the queue class.
 
@@ -200,8 +200,8 @@ The table below summarize the member variables of the queue class.
 | `data`  | Same as array | Holds values being placed on the queue.                                    |
 
 ### Member Variables of Queue Class
-In Assignment #3 the data will be an array of `Passenger` structures, which is
-defined in `cqueue.h` as:
+In [Assignment #3](Assignment-3) the data will be an array of `Passenger`
+structures, which is defined in `cqueue.h` as:
 
 ```cpp
 struct Passenger {
