@@ -90,19 +90,19 @@ It's NOT a valid expression
 ```
 
 ### Stack Class
-[Module #3](Module-3---Stack), which accompanies this assignment, explains a
-[stack](Module-3---Stack#stack) and how it will be represented by a
-[class](Module-3---Stack#classes) having the
-[member variables](Module-3---Stack#class-member-variables) and
-[member functions](Module-3---Stack#class-member-functions)
-(including a [constructor](Module-3---Stack#constructor)) appropriate for a
+[Module #3](Module-3-—-Stack), which accompanies this assignment, explains a
+[stack](Module-3-—-Stack#stack) and how it will be represented by a
+[class](Module-3-—-Stack#classes) having the
+[member variables](Module-3-—-Stack#class-member-variables) and
+[member functions](Module-3-—-Stack#class-member-functions)
+(including a [constructor](Module-3-—-Stack#constructor)) appropriate for a
 stack.
 
 ### Multiple Files
 The class will be written using
-[header and implementation files](Module-3---Stack#using-header-and-implementation-files-to-create-a-class).
-Your program also will include a [driver file](Module-3---Stack#driver), so your
-[multi-file project](Module-3---Stack#multi-file-projects) will have three
+[header and implementation files](Module-3-—-Stack#using-header-and-implementation-files-to-create-a-class).
+Your program also will include a [driver file](Module-3-—-Stack#driver), so your
+[multi-file project](Module-3-—-Stack#multi-file-projects) will have three
 files:
 
 | File Name    | Purpose                        |
@@ -111,7 +111,7 @@ files:
 | `cstack.cpp` | Implementation file for stack. |
 | `test.cpp`   | Driver file.                   |
 
-[Module #3](Module-3---Stack) gives you the `test.cpp` file and all the
+[Module #3](Module-3-—-Stack) gives you the `test.cpp` file and all the
 information necessary to write the `cstack.h` file. Your job is to write the
 `cstack.cpp` file. All class members (variables and functions) must be `private`
 unless they need to be `public`.
@@ -128,7 +128,7 @@ You bet you do! You're a student of Genghis Khent—err, Jeff Kent. Forget you
 heard that.
 
 You'll find under _Modules_ on the class' CANVAS website Module #3
-([Stack](Module-3---Stack)). Please also review Section 5.1 of the textbook.
+([Stack](Module-3-—-Stack)). Please also review Section 5.1 of the textbook.
 
 You also can post in the discussion forum on the class' CANVAS website.
 Remember, you can post a few lines of code to provide context to your question,
