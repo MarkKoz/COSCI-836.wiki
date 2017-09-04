@@ -128,7 +128,7 @@ and decrementing each time you take off (`Pop`) an element off of the stack.
 
 While it may be intuitive that you increment `top` when you push and decrement
 `top` when you pop, less intuitive is the starting value of `top`. This issue is
-discussed below in connection with the [Constructor](#Constructor).
+discussed below in connection with the [Constructor](#constructor).
 
 The following table summarizes the member variables of the stack class.
 
@@ -138,11 +138,12 @@ The following table summarizes the member variables of the stack class.
 | `top`  | `int`     | Index of the last element of array that holds a value of the stack. |
 | `data` | `char[]`  | Holds values being placed on the stack.                             |
 
-#### Class Member Functions
+### Class Member Functions
 Classes also have member functions. The member functions perform the operations
 of the class. The operations of a stack are discussed above. The following table
 summarizes the member functions of the `Stack` class.
 
+#### Member Functions of Stack Class
 | Name      | Return Value | Parameters | Description                                                                                                                                               |
 |-----------|--------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `Push`    | `void`       | `char`     | Assigns the parameter (a character) to the index one greater than the existing top index of the array and increments the `top` variable to the new index. |
