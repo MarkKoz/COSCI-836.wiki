@@ -79,11 +79,11 @@ The class will be written using header and implementation files.  Your program
 also will include a driver file, so your multi-file project will have these
 three files and no others:
 
-| File Name   | Purpose                       |
-|-------------|-------------------------------|
-| `cqueue.h`  | Header file for queue         |
-| `queue.cpp` | Implementation file for queue |
-| `test.cpp`  | Driver file                   |
+| File Name    | Purpose                       |
+|--------------|-------------------------------|
+| `cqueue.h`   | Header file for queue         |
+| `cqueue.cpp` | Implementation file for queue |
+| `test.cpp`   | Driver file                   |
 
 ### Your Job
 The [code/output handout](Assignment-3-—-Code-&-Outputs) provides all the code
