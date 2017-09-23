@@ -79,17 +79,17 @@ The class will be written using header and implementation files.  Your program
 also will include a driver file, so your multi-file project will have these
 three files and no others:
 
-### Your Job
-The [code/output handout](Assignment-3-—-Code-&-Outputs) provides all the code
-for the `cqueue.h` file (except the value of one constant) and the `test.cpp`
-file except the implementation of the add, delete and show functions. Your job
-is to complete those two files and write the `cqueue.cpp` file.
-
 | File Name   | Purpose                       |
 |-------------|-------------------------------|
 | `cqueue.h`  | Header file for queue         |
 | `queue.cpp` | Implementation file for queue |
 | `test.cpp`  | Driver file                   |
+
+### Your Job
+The [code/output handout](Assignment-3-—-Code-&-Outputs) provides all the code
+for the `cqueue.h` file (except the value of one constant) and the `test.cpp`
+file except the implementation of the add, delete and show functions. Your job
+is to complete those two files and write the `cqueue.cpp` file.
 
 ### What You Turn In
 Turn in to CANVAS a `ZIP` file of `cqueue.h`, `cqueue.cpp`, and `test.cpp`. I do
