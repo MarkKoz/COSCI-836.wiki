@@ -85,6 +85,12 @@ for the `cqueue.h` file (except the value of one constant) and the `test.cpp`
 file except the implementation of the add, delete and show functions. Your job
 is to complete those two files and write the `cqueue.cpp` file.
 
+| File Name   | Purpose                       |
+|-------------|-------------------------------|
+| `cqueue.h`  | Header file for queue         |
+| `queue.cpp` | Implementation file for queue |
+| `test.cpp`  | Driver file                   |
+
 ### What You Turn In
 Turn in to CANVAS a `ZIP` file of `cqueue.h`, `cqueue.cpp`, and `test.cpp`. I do
 **not** need or want the other files that Visual C++ generates—just the code
