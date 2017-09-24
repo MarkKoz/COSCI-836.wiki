@@ -48,7 +48,7 @@ incremented when you `Enqueue`. Neither `front` nor `rear` are ever decremented.
 
 ### What happens when you reach the last index of the array?
 While normally you increment `front` when you `Dequeue` and `rear` when you
-enqueue, when `front` or `rear` are at the last index of the array, you can't
+`Enqueue`, when `front` or `rear` are at the last index of the array, you can't
 increment them, or they will point to an index out of range of the array. In a
 circular or ring queue, when `front` or `rear` are at the last index of the
 array, incrementing them results in their "wrapping around" the end of the array
