@@ -6,7 +6,7 @@ handout provides sample output.
 
 ### cqueue.h
 ```cpp
-const int MAX = ??;  //To do: determine appropriate number
+const int MAX = ??;  // To do: determine appropriate number
 
 struct Passenger {
     char name[80];
