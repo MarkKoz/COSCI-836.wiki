@@ -73,7 +73,7 @@ _variables_ and _member functions_, and are written using _specification_ and
 _implementation_ files. Additionally, _instances_ of the class are created with
 _constructors_. These concepts now will be discussed.
 
-NOTE: The examples in the book use template classes, which is a type of class.
+_Note_: The examples in the book use template classes, which is a type of class.
 Template classes are explained in Section 4.2. You don't need to use template
 classes, but if you do, such as for consistency with the book examples, then the
 [Template Classes handout](https://www.genghiskhent.com/jak/836/handouts/templates.html)
