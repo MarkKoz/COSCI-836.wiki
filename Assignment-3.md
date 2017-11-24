@@ -95,8 +95,8 @@ is to complete those two files and write the `cqueue.cpp` file.
 Turn in to CANVAS a `ZIP` file of `cqueue.h`, `cqueue.cpp`, and `test.cpp`. I do
 **not** need or want the other files that Visual C++ generates—just the code
 you wrote—as I can just include your files in a project I create. You also may
-include in your zip file a `pleaformercy.txt` file with any comments or message
-you want to give to me.
+include in your `ZIP` file a `pleaformercy.txt` file with any comments or 
+message you want to give to me.
 
 ### Need Help?
 You bet you do! You're a student of Genghis Khent—err, Jeff Kent. Forget you
