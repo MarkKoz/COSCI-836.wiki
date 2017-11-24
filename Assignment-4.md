@@ -44,13 +44,13 @@ The [code/output handout](Assignment-4-—-Code-&-Outputs) already provides all
 the code for the `test.cpp` file, and that code should not be changed. Your
 tasks are:
 
-1.  Complete the the `personlist.h` file. The
+1. Complete the the `personlist.h` file. The
 [code/output handout](Assignment-4-—-Code-&-Outputs) provides all the code for
 this file except for any private member functions you decide to add. However,
 you cannot add any additional member variables or public member functions than
 those already provided in the
 [code/output handout](Assignment-4-—-Code-&-Outputs).
-2.  Write the `personlist.cpp` file.
+2. Write the `personlist.cpp` file.
 
 ### What You Turn In
 Turn in to CANVAS a `ZIP` file of `personlist.h`, `personlist.cpp` and
