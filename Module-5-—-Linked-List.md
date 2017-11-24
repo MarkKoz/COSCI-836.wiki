@@ -114,22 +114,26 @@ start of the linked list. With `currPtr`, you can compare the amount of the
 `bribe` in that node with the amount of the `bribe` in the node to be added, or
 print out the contents of the entire linked list.
 
+##### Functions that return state of list
 | Name        | Description                                                                                                                                                                    |
 |-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `IsEmpty`   | The list is empty if it has no nodes. `head` will point to `nullptr` if there are no nodes. Otherwise it will point to the first node.                                         |
 | `EndOfList` | You are at the end of the list when the value of `currPtr` is `nullptr`, which is true if the list is empty or `currPtr` was pointing to the last node before it was advanced. |
 
+##### Functions that move pointer in list
 | Name      | Description                                                                                                                                                                                                                                                       |
 |-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `Advance` | This function moves `currPtr` to point to the next node, or `nullptr` if `currPtr` was pointing to the last node before it was advanced. This assumes and therefore you need to test that `currPtr` was not already pointing to `nullptr` before it was advanced. |
 | `Reset`   | This function resets `currPtr` to point to `head`.                                                                                                                                                                                                                |
 | `PrevPtr` | This function returns a pointer to the node before the one pointed to by `currPtr`. This assumes the list is not empty and that `currPtr` does not point to the first node.                                                                                       |
 
+##### Functions that insert node in list
 | Name           | Description                                                                                                                                                                   |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `InsertBefore` | Inserts the new node pointed to by its argument in the list before another node pointed to by `currPtr`. See [_Adding a Node to the List_](#adding-a-node-to-the-list) below. |
 | `InsertAfter`  | Same as `InsertBefore` except new node inserted at the end of the list after the last node. See [_Adding a Node to the List_](#adding-a-node-to-the-list) below.              |
 
+##### Functions to view/return nodes
 | Name      | Description                                                                                                                                                                                                                                                 |
 |-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `CurrRec` | This function returns a `PersonRec` object whose `name` and `bribe` members have the same values as that of the node to which `currPtr` points. This assumes and therefore you need to ensure before calling this function that `currPtr` points to a node. |
