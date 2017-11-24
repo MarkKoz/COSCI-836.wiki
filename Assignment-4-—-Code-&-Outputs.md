@@ -20,7 +20,7 @@ public:
     PersonList();
     ~PersonList();
     void ViewList();
-    void AddToList ();
+    void AddToList();
 
 private:
     PersonRec* head;
@@ -43,10 +43,10 @@ private:
 
 using namespace std;
 
-int displayMenu (void);
+int displayMenu();
 void processChoice(int, PersonList&);
 
-int main () {
+int main() {
     int num;
     PersonList myList;
 
@@ -61,7 +61,7 @@ int main () {
     return 0;
 }
 
-int displayMenu (void) {
+int displayMenu() {
     int choice;
 
     cout << "\nMenu\n";
