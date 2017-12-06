@@ -81,9 +81,9 @@ by one, until the last node is deleted.
 The other two `public` member functions, which are called in the driver file
 (see [driver file code](Assignment-4-—-Code-&-Outputs#testcpp)) are:
 
-* void AddToList()` - This function creates a new node, assigns its data members
-`name` and `bribe` the values obtained from user input, and adds the node to
-list by calling a helper function. See
+* `void AddToList()` - This function creates a new node, assigns its data
+members `name` and `bribe` the values obtained from user input, and adds the
+node to list by calling a helper function. See
 [_Adding a Node to the List_](#adding-a-node-to-the-list) below.
 
 * `void ViewList()` - This function prints to the screen the contents of list or
