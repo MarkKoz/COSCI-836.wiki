@@ -76,10 +76,10 @@ Following this principle, the public functions in the `CTree` class take no
 parameters, thus reducing the chances for "bad data."
 
 #### Constructor and Destructor
-| Name   | Access   | Description                            |
-|--------|----------|----------------------------------------|
-| CTree  | `public` | Initializes the value of `root`.       |
-| ~CTree | `public` | Deletes the dynamically creates nodes. |
+| Name     | Access   | Description                            |
+|----------|----------|----------------------------------------|
+| `CTree`  | `public` | Initializes the value of `root`.       |
+| `~CTree` | `public` | Deletes the dynamically creates nodes. |
 
 #### State
 | Name      | Return Value | Parameters | Access    | Description                                                                                                                                                                                                                    |
