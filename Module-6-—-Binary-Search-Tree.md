@@ -57,7 +57,7 @@ PersonRec(char*, int, PersonRec*, PersonRec*);
 ### CTree Class
 You will create one class (named `CTree`) that represents the binary search
 tree. This class has only one member variable, `root`, whose data type is
-`PersonRec`* (a pointer to a `PersonRec` structure). The book discusses what a
+`PersonRec*` (a pointer to a `PersonRec` structure). The book discusses what a
 root is.
 
 Your `CTree` class will have a constructor and destructor, and may have some or
