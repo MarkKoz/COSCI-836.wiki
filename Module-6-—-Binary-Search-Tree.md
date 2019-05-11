@@ -1,4 +1,4 @@
-[Assignment #5](Assignment%205.html) is another bribe program, like
+[Assignment #5](Assignment-5) is another bribe program, like
 [Assignment #4](Assignment-4). Unlike [Assignment #4](Assignment-4), it does not
 involve linked lists, but instead binary search trees. Chapter 8 covers trees,
 and in particular binary search trees. This lecture will supplement the book. It
